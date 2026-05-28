@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SleekTech | Future of Tech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Sleek<span>Tech</span></div>
+        <ul class="nav-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#about">About</a></li>
+            <li><button id="theme-btn">Toggle Theme</button></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>The Next Generation of Innovation</h1>
+            <p>Experience seamless performance, jaw-dropping design, and absolute control. Built for creators, engineered for everyone.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" id="cta-btn">Get Started</button>
+                <button class="btn-secondary">Learn More</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="features-section">
+        <h2>Why Choose Us?</h2>
+        <div class="grid-container">
+            <div class="feature-box">
+                <h3>⚡ Lightning Fast</h3>
+                <p>Optimized code and powerful structures ensure zero lag and instant response times.</p>
+            </div>
+            <div class="feature-box">
+                <h3>🔒 Pure Security</h3>
+                <p>Your data belongs to you. Built with top-tier, enterprise-grade encryption standard protocols.</p>
+            </div>
+            <div class="feature-box">
+                <h3>🎨 Beautiful UI</h3>
+                <p>A minimalist design language crafted meticulously to be incredibly pleasing to the eyes.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="newsletter-section">
+        <h2>Stay in the Loop</h2>
+        <p>Subscribe to our newsletter for exclusive updates, tech insights, and early access releases.</p>
+        <form id="newsletter-form">
+            <input type="email" id="email-input" placeholder="Enter your best email..." required>
+            <button type="submit" class="btn-primary">Subscribe</button>
+        </form>
+        <p id="form-message" class="form-message"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
